@@ -29,14 +29,10 @@ This repository includes:
 
 This project was a significant first step into web development, testing not only our technical skills but also our teamwork and project management capabilities.
 
-## Team Members
+## Team
 
-**BADANI Shoukry**: Team leader, responsible for task distribution and coordination.
-
-**HADJHABIB Jalil**: Contributed despite being new to Laravel, learned while performing tasks and advancing the project.
-
-**KANOUN Karim**: Despite time constraints and having to catch up on missed courses due to an accident, contributed significantly with the help of the team.
+A team of three CESI EXIA students. I worked on the Laravel application, which I learned while building it.
 
 ## Conclusion
 
-This project was very enriching for us three and allowed us to discover how to create a website and work in a coordinated group. We're a bit sour due to the lack of work and non-presence of two group members.
+This project taught us how to build a complete website and how to plan and coordinate work as a team.
